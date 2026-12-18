@@ -1,5 +1,9 @@
 <h1 align="center">mcp-jobs</h1>
 
+<p align="center">
+  合作伙伴：<a href="https://curl.qcloud.com/kmsgnXbm"><img src="https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-workbuddy.png" alt="腾讯 WorkBuddy"></a> <a href="https://curl.qcloud.com/LwGF7bzd"><img src="https://raw.githubusercontent.com/dushaobindoudou/dsh-plugin/main/assets/tencent-promo/tencent-cloud.png" alt="腾讯云国际站"></a>
+</p>
+
 <p align="center"><strong>在 MCP 客户端查职位，把投递和跟进放进同一个流程。</strong></p>
 
 <p align="center">BOSS 直聘 · 猎聘 · 前程无忧（51job）· 智联招聘</p>
@@ -137,6 +141,8 @@ pnpm exec playwright install chromium
 ## English
 
 **mcp-jobs** is an MCP server for job search across BOSS Zhipin, Liepin, 51job, and Zhaopin. The standalone Skill compares job descriptions, drafts recruiter messages, and maintains a progress table from user-provided updates. The published mcp-jobs npm release provides job search and details. The 2.0 development branch adds original-site application handoff, local tracking, and resumable notifications for clients such as WorkBuddy. Recruiter replies enter the tracker through user-reported updates.
+
+Partners: [Tencent WorkBuddy](https://curl.qcloud.com/kmsgnXbm) · [Tencent Cloud International](https://curl.qcloud.com/LwGF7bzd).
 
 ## License
 
